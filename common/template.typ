@@ -6,7 +6,7 @@
 #let color-accent = rgb("#8a1414")     // Темно-красный (варгейм-акцент)
 #let color-dark = rgb("#1a1a1a")       // Основной текст
 #let color-border = rgb("#555555")     // Рамки
-#let color-header-bg = rgb("#8a1414")  // Шапки таблиц
+#let color-header-bg = rgb("#00000000")  // Шапки таблиц
 #let color-sub-bg = rgb("#f4e8e8")     // Подшапки таблиц
 #let color-box-bg = rgb("#f7f3ee")     // Фон авторских плашек (пергамент)
 #let color-box-border = rgb("#6b2a1a") // Рамка авторских плашек
@@ -16,22 +16,31 @@
   subtitle: "КНИГА ПРАВИЛ",
   version: "1.4",
   author: "JawRippa / ComboBreaker",
+  columns: 1,
   print-friendly: false,
   body,
 ) = {
   set document(title: title + " — " + subtitle, author: author)
 
-  // Фон страниц: легкий оттенок пергамента или чистый белый для печати
+  // Фон страниц: изображение пергамента image2 или чистый белый для печати
   let page-bg = if print-friendly {
     white
   } else {
-    rgb("#fbf9f6")
+    none
+  }
+
+  let page-bg-image = if not print-friendly {
+    image("assets/image2.jpeg", width: 100%, height: 100%, fit: "cover")
+  } else {
+    none
   }
 
   set page(
     paper: "a4",
+    columns: columns,
     margin: (x: 1.6cm, top: 2.0cm, bottom: 2.2cm),
     fill: page-bg,
+    background: page-bg-image,
     header: context {
       let page-num = counter(page).get().first()
       if page-num > 1 {
@@ -63,7 +72,7 @@
   // Типографика
   set text(
     font: ("Calibri", "Arial"),
-    size: 9.5pt,
+    size: 12pt,
     fill: color-dark,
     lang: "ru"
   )

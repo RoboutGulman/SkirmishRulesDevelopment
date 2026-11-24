@@ -7,12 +7,19 @@ Desktop.ini
 *.tmp
 *.bak
 *.log
+scratch/
+temp/
+tmp/
 
 # Typst cache
 .typst/
+
+# Intermediate extracted raw files
+**/extracted_raw/
 
 # IDE / Editor configuration (keep extensions recommendation)
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
+.agents/

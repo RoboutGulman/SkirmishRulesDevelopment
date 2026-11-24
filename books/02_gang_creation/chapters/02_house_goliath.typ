@@ -2,7 +2,7 @@
 // Глава 2: Дом Голиаф (House Goliath)
 // =====================================================================
 
-#import "/common/components.typ": fighter-card, skill-matrix, callout
+#import "/common/components.typ": fighter-profile, skill-matrix, callout
 
 = Дом Голиаф (House Goliath)
 
@@ -14,10 +14,10 @@
 
 == Состав банды Дома Голиаф
 
-#fighter-card(
+#fighter-profile(
   name: "Тиран (Forge Tyrant)",
   title-suffix: "Лидер банды",
-  cost: "130 кредитов",
+  cost: "130 cr.",
   stats: (m: "4\"", ws: "3+", bs: "3+", s: "4", t: "4", w: "2", i: "4+", a: "3", ld: "5+", cl: "5+", wil: "7+", int: "7+"),
   equipment: ("Боевой тесак", "Бронежилет (Flak Armour)"),
   skills: ("Bullcharge", "Nerves of Steel"),
@@ -29,10 +29,10 @@
 
 #v(10pt)
 
-#fighter-card(
+#fighter-profile(
   name: "Босс кузницы (Forge Boss)",
   title-suffix: "Чемпион",
-  cost: "95 кредитов",
+  cost: "95 cr.",
   stats: (m: "4\"", ws: "3+", bs: "4+", s: "4", t: "4", w: "2", i: "4+", a: "2", ld: "6+", cl: "6+", wil: "7+", int: "8+"),
   equipment: ("Тяжелый клуб", "Пистолет Stub Gun"),
   skills: ("True Grit"),
@@ -43,10 +43,10 @@
 
 #v(10pt)
 
-#fighter-card(
+#fighter-profile(
   name: "Громила (Bruiser)",
   title-suffix: "Рядовой гангер",
-  cost: "55 кредитов",
+  cost: "55 cr.",
   stats: (m: "4\"", ws: "4+", bs: "4+", s: "4", t: "4", w: "1", i: "4+", a: "1", ld: "7+", cl: "6+", wil: "8+", int: "9+"),
   equipment: ("Тесак или Дробовик на выбор"),
   skills: (),
@@ -57,10 +57,10 @@
 
 #v(10pt)
 
-#fighter-card(
+#fighter-profile(
   name: "Задира (Bully)",
   title-suffix: "Юнец / Проспект",
-  cost: "35 кредитов",
+  cost: "35 cr.",
   stats: (m: "5\"", ws: "4+", bs: "5+", s: "3", t: "4", w: "1", i: "4+", a: "1", ld: "8+", cl: "7+", wil: "8+", int: "9+"),
   equipment: ("Автопистолет"),
   skills: (),

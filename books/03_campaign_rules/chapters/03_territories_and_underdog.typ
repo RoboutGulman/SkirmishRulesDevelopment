@@ -2,7 +2,7 @@
 // Глава 3: Территории и Правила Андердога (Territories & Underdog)
 // =====================================================================
 
-#import "/common/components.typ": callout
+#import "/common/components.typ": *
 
 = Территории Доминиона и Преимущества Андердога
 
@@ -13,7 +13,7 @@
 #table(
   columns: (1.8fr, 1.2fr, 3.5fr),
   stroke: 0.5pt + rgb("#d0c8b8"),
-  fill: (col, row) => if row == 0 { rgb("#8a1414") } else if calc.even(row) { rgb("#fbf9f6") } else { white },
+  fill: (col, row) => if row == 0 { color-header-bg } else if calc.even(row) { rgb("#f2e8e6") } else { rgb("#fffaf8") },
   inset: 6pt,
   [*Территория*], [*Доход в казну*], [*Особые преимущества (Boons)*],
   [Шлаковая шахта (Slag Mine)], [D6 x 10 кредитов], [Дом Голиаф получает дополнительно +D6 x 10 кредитов благодаря тяжелому труду.],
