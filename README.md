@@ -161,6 +161,19 @@ typst compile --root . books/01_core_rules/main.typ release/Gang_Showdown_01_Cor
 
 ---
 
+## 🧪 Рабочие документы (development docs)
+
+Черновики отдельных механик (например, дуэлей) лежат в `development_docs/`.
+Новый документ создаётся копированием `development_docs/template.typ` и
+сборкой из корня репозитория:
+
+```powershell
+typst compile --root . development_docs/<механика>.typ scratch/development_docs/<механика>.pdf
+```
+
+Готовый PDF попадает в `scratch/` и не коммитится. Подробности и соглашения —
+в `development_docs/README.md`.
+
 ## 🤖 Редактирование с помощью Antigravity
 
 Благодаря модульности и чистому синтаксису Typst, разработку очень удобно вести совместно с **Antigravity**.
